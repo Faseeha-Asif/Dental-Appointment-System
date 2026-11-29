@@ -131,7 +131,13 @@ The application supports three different user roles: <strong>Admin, Dentist, and
 
 <h3>🏠 Home Page</h3>
 
-<!-- Add your homepage screenshot here -->
+<h3>🏠 Homepage</h3>
+
+<p align="center">
+  <img src="Screenshots/HomePage.png"
+       alt="Dental Appointment System Homepage"
+       width="850">
+</p>
 
 <h3>👤 Patient Module</h3>
 
