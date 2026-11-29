@@ -125,7 +125,7 @@ The application supports three different user roles: <strong>Admin, Dentist, and
   </tbody>
 </table>
 
-<h2>📸 Application Screenshots</h2>
+<h2>Application Screenshots</h2>
 
 <p>Below are screenshots of the application's main interfaces.</p>
 
@@ -168,78 +168,30 @@ The application supports three different user roles: <strong>Admin, Dentist, and
     <td align="center">
       <img src="Screenshots/Dentist_Module(1).PNG" width="250" alt="Patient Login">
       <br>
-      <strong>Patient Login</strong>
+      <strong>Dentist's Weekly Schedule</strong>
     </td>
     <td align="center">
       <img src="Screenshots/Dentist_Module(2).PNG" width="250" alt="Patient Dashboard">
       <br>
-      <strong>Patient Dashboard</strong>
+      <strong>Appointment List</strong>
     </td>
     <td align="center">
       <img src="Screenshots/Dentist_Module(3).PNG" width="250" alt="Appointment Booking">
       <br>
-      <strong>Appointment Booking</strong>
+      <strong>Dental Record for Patient</strong>
     </td>
   </tr>
 </table>
 
 
-<h3>⚙️ Admin Module</h3>
+<h3>Admin Module</h3>
+<p align="center">
+  <img src="Screenshots/=Admin_Module.PNG"
+       alt="Dental Appointment System Homepage"
+       width="850">
+</p>
 
-<!-- Add admin dashboard and management screenshots here -->
-
-<h3>💳 Billing & Dental Records</h3>
-
-<!-- Add billing and dental record screenshots here -->
-
-<h2>📂 Project Structure</h2>
-
-<pre>
-dentist_appointment_system/
-│
-├── app/
-│   ├── Http/
-│   │   └── Controllers/
-│   ├── Models/
-│   └── Providers/
-│
-├── bootstrap/
-├── config/
-├── database/
-│   ├── migrations/
-│   ├── seeders/
-│   └── database.sqlite
-│
-├── public/
-│   └── assets/
-│
-├── resources/
-│   ├── css/
-│   ├── js/
-│   └── views/
-│       ├── auth/
-│       ├── dentist_system/
-│       ├── layouts/
-│       └── components/
-│
-├── routes/
-│   ├── web.php
-│   └── auth.php
-│
-├── storage/
-├── tests/
-│
-├── .env.example
-├── .gitignore
-├── artisan
-├── composer.json
-├── package.json
-├── phpunit.xml
-├── vite.config.js
-└── README.md
-</pre>
-
-<h2>⚙️ Installation & Setup</h2>
+<h2>Installation & Setup</h2>
 
 <p>Follow these steps to run the project locally.</p>
 
@@ -303,27 +255,3 @@ npm run build</code></pre>
 
 <p><a href="http://127.0.0.1:8000">http://127.0.0.1:8000</a></p>
 
-<h2>🚀 Future Enhancements</h2>
-
-<ul>
-  <li>Automated appointment notifications and reminders.</li>
-  <li>Online payment gateway integration.</li>
-  <li>Enhanced appointment conflict detection.</li>
-  <li>Advanced reporting and analytics.</li>
-  <li>Improved role-based access control.</li>
-</ul>
-
-<h2>👩‍💻 Author</h2>
-
-<p><strong>Your Name</strong></p>
-
-<ul>
-  <li>GitHub: <a href="YOUR_GITHUB_PROFILE_URL">Your GitHub Profile</a></li>
-</ul>
-
-<hr>
-
-<p align="center">
-  <strong>Dental Appointment Management System</strong><br>
-  Developed using Laravel and PHP.
-</p>
