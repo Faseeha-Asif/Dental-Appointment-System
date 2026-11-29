@@ -138,9 +138,6 @@ The application supports three different user roles: <strong>Admin, Dentist, and
 </p>
 
 <h3>Patient Module</h3>
-
-<h3>👤 Patient Module</h3>
-
 <table>
   <tr>
     <td align="center">
@@ -165,9 +162,27 @@ The application supports three different user roles: <strong>Admin, Dentist, and
 </table>
 
 </p>
-<h3>🦷 Dentist Module</h3>
+<h3>Dentist Module</h3>
+<table>
+  <tr>
+    <td align="center">
+      <img src="Screenshots/Dentist_Module(1).PNG" width="250" alt="Patient Login">
+      <br>
+      <strong>Patient Login</strong>
+    </td>
+    <td align="center">
+      <img src="Screenshots/Dentist_Module(2).PNG" width="250" alt="Patient Dashboard">
+      <br>
+      <strong>Patient Dashboard</strong>
+    </td>
+    <td align="center">
+      <img src="Screenshots/Dentist_Module(3).PNG" width="250" alt="Appointment Booking">
+      <br>
+      <strong>Appointment Booking</strong>
+    </td>
+  </tr>
+</table>
 
-<!-- Add dentist dashboard and availability screenshots here -->
 
 <h3>⚙️ Admin Module</h3>
 
