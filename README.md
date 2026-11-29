@@ -16,7 +16,7 @@
 
 <hr>
 
-<h2>📌 Project Overview</h2>
+<h2>Project Overview</h2>
 
 <p>
 The <strong>Dental Appointment Management System</strong> is a web-based application developed to simplify and manage dental clinic operations. It provides a centralized platform for patients, dentists, and administrators to manage appointments, dentist availability, patient information, dental records, and billing.
@@ -26,7 +26,7 @@ The <strong>Dental Appointment Management System</strong> is a web-based applica
 The application supports three different user roles: <strong>Admin, Dentist, and Patient</strong>, each having separate login interfaces and functionalities.
 </p>
 
-<h2>👥 User Roles & Functionalities</h2>
+<h2>User Roles & Functionalities</h2>
 
 <h3>1. Administrator</h3>
 
@@ -65,7 +65,7 @@ The application supports three different user roles: <strong>Admin, Dentist, and
   <li>Access personal dental records.</li>
 </ul>
 
-<h2>✨ Key Features</h2>
+<h2>Key Features</h2>
 
 <ul>
   <li><strong>Multi-Role Login System:</strong> Separate authentication interfaces for administrators, dentists, and patients.</li>
@@ -77,7 +77,7 @@ The application supports three different user roles: <strong>Admin, Dentist, and
   <li><strong>Database Integration:</strong> Store and retrieve application data through relational database tables.</li>
 </ul>
 
-<h2>🛠️ Technologies & Tools</h2>
+<h2>Technologies & Tools</h2>
 
 <table>
   <thead>
@@ -103,7 +103,7 @@ The application supports three different user roles: <strong>Admin, Dentist, and
   </tbody>
 </table>
 
-<h2>🗄️ Database Structure</h2>
+<h2>Database Structure</h2>
 
 <p>The application uses the following main database tables:</p>
 
