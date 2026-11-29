@@ -186,7 +186,7 @@ The application supports three different user roles: <strong>Admin, Dentist, and
 
 <h3>Admin Module</h3>
 <p align="center">
-  <img src="Screenshots/=Admin_Module.PNG"
+  <img src="Screenshots/Admin_Module.PNG"
        alt="Dental Appointment System Homepage"
        width="850">
 </p>
