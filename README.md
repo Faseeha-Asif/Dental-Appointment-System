@@ -148,7 +148,7 @@ The application supports three different user roles: <strong>Admin, Dentist, and
       <br><strong>New Patient Registration</strong>
     </td>
     <td align="center">
-      <img src="=Screenshots/Patient_Module(2).PNG" width="350">
+      <img src="Screenshots/Patient_Module(2).PNG" width="350">
       <br><strong>Patient Login</strong>
     </td>
   </tr>
@@ -158,7 +158,7 @@ The application supports three different user roles: <strong>Admin, Dentist, and
       <br><strong>Patient Dashboard</strong>
     </td>
     <td align="center">
-      <img src="sScreenshots/Patient_Module(4).PNG" width="350">
+      <img src="Screenshots/Patient_Module(4).PNG" width="350">
       <br><strong>Appointment Booking</strong>
     </td>
   </tr>
